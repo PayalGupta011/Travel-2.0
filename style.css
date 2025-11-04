@@ -1,0 +1,148 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body{
+    background-image: url(bg.jpg);
+}
+nav{width: 100%;
+    height: 95px;
+    display: flex;
+    background-color: rgb(0, 0, 11);
+    align-items: center;
+}
+
+.logo{position: relative;
+    left: 30px;
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.logo span{
+    color:orangered;
+}
+
+.link{
+    display: flex;
+    gap: 60px;
+}
+.link a{
+    color: aliceblue;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: bold;
+    position: relative;
+    left: 630px;
+}
+
+.main{
+    width: 100%;
+    display: flex;
+}
+
+.left{padding: 50px;
+  width: 50%;
+  height: 120vh;
+  background: rgba(0, 0, 28, 0.742); /* semi-transparent black */
+  backdrop-filter: blur(8px);     /* blur effect */
+  -webkit-backdrop-filter: blur(8px); /* for Safari */
+  color: white;
+}
+
+.left h1{ position: relative;
+    top: 10px;
+    font-size: 84px;
+    font-weight: bold;
+}
+
+.left .exp{
+     position: relative;
+    top: 32px;
+    font-size: 25px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.left h3{
+    font-size: 30px;
+    position: relative;
+    top: 62px;
+    
+}
+
+.left h5{position: relative;
+    top:68px;
+    font-size: 13px;
+    font-weight: normal;
+    color: rgb(224, 159, 37);
+}
+
+.left h5 span{
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.left input{
+     width:370px;
+    height: 40px;
+    padding-left: 10px;
+    font-size: 12px;
+    border: none;
+    outline: none;
+    top:77px;
+    position: relative;
+}
+
+
+.left button{
+    top: 80px;
+    width: 70px;
+    height: 40px;
+    outline: none;
+    border: none;
+    font-size: 20px;
+    color: white;
+    right: 5px;
+    position: relative;
+    background-color: rgb(243, 158, 0);
+}
+
+.para{
+    position: relative;
+    top: 100px;
+    font-size: 18px;
+    font-family: sans-serif;
+    color: rgb(216, 227, 247);
+    line-height: 1.5;
+    
+}
+
+.social{
+    position: relative;
+    top: 200px;
+     font-size: 20px;
+    display:flex;
+    gap: 15px;
+    color: rgb(13, 78, 119);
+}
+
+.social i:hover{
+    color: white;
+}
+
+
+
+
+
+
+
+
+
+
+
+.right{
+
+}
